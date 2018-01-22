@@ -1,7 +1,7 @@
 Meeting 2: January 22 2018
 
--CI user story is good
--User story multiple ppl, task is one person
+-CI user story is good  
+-User story multiple ppl, task is one person  
 -Set up own environment as a task, this is for everybody
 -Doing it on the wrong folder so chmod wont work -> was still failing before this
 -Can you run travis script manually?
