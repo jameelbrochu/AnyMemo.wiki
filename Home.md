@@ -7,3 +7,8 @@ Welcome to the AnyMemo wiki!
 ### Sprint 1:
 * [Meeting Minutes 1](https://github.com/jameelbrochu/AnyMemo/wiki/Meeting-Minutes-1)
 * [Meeting Minutes 2](https://github.com/jameelbrochu/AnyMemo/wiki/Meeting-Minutes-2)
+## Diagrams
+* [Component Diagram](https://github.com/jameelbrochu/AnyMemo/wiki/Component-Diagram)
+* [Layered Diagram](https://github.com/jameelbrochu/AnyMemo/wiki/Layered-Diagram)
+* [Class Diagram](https://github.com/jameelbrochu/AnyMemo/wiki/Class-Diagram)
+ 
