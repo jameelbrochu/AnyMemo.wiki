@@ -7,7 +7,7 @@
 ![activity](https://user-images.githubusercontent.com/25259429/35531919-78a77c5a-0506-11e8-9e20-10c34ce48491.jpeg)
 
 **DAO:**
-![dao](https://user-images.githubusercontent.com/25259429/35531920-78da2e5c-0506-11e8-9e88-35fb69229447.jpeg)
+![dao](https://user-images.githubusercontent.com/25109164/36078516-88e43966-0f45-11e8-9d27-98225c3ea28e.png)
 
 **Provider:**
 ![provider](https://user-images.githubusercontent.com/25259429/35531921-79366dc0-0506-11e8-89c3-82a844f2bb06.jpeg)
