@@ -15,6 +15,13 @@ If you don't want to delete all the Docker volumes on your computer, you can sea
 docker volume ls
 docker volume rm <name_of_volume>
 ```
+```
+docker volume create jenkins-vol
+```
+```
+docker run --name jenkins-container -p 8080:8080 -p 50000:50000 -v jenkins-vol:/var/jenkins_home -d jenkins
+```
+
 Get the Android Emulator plugin and then go to the configure file in your Jenkins project
 ![emulator](https://user-images.githubusercontent.com/15826622/35996611-fb0abe06-0ce4-11e8-9acc-8ed2d10d9718.PNG)
 
