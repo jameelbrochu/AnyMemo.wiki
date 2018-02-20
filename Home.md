@@ -16,4 +16,5 @@ Welcome to the AnyMemo wiki!
 * [Component Diagram](https://github.com/jameelbrochu/AnyMemo/wiki/Component-Diagram)
 * [Layered Diagram](https://github.com/jameelbrochu/AnyMemo/wiki/Layered-Diagram)
 * [Class Diagram](https://github.com/jameelbrochu/AnyMemo/wiki/Class-Diagram)
- 
+## Test Results
+* [Results Per Release](https://github.com/jameelbrochu/AnyMemo/wiki/Test-Results-Per-Release)
