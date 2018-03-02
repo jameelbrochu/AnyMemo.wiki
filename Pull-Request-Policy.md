@@ -1,1 +1,8 @@
-Policy
+Before merging a pull request:
+1. All members who did not make changes must be reviewers.
+2. At least two reviewers must have thoroughly reviewed the code, commented and approved.
+3. If bugs are identified, create a bug.
+
+After merging the pull request:
+1. After merging the pull request, close all completed issues associated with the pull request.
+2. Update the class diagram.
