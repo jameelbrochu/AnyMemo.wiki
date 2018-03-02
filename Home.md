@@ -1,5 +1,7 @@
 Welcome to the AnyMemo wiki!
 
+## Pull Request Policy
+
 ## Coding Conventions 
 ### AOSP Java Coding Style:
 * [AOSP Java Coding Style Tips](https://github.com/jameelbrochu/AnyMemo/wiki/AOSP-Java-Coding-Style)
