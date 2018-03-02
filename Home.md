@@ -15,6 +15,11 @@ Welcome to the AnyMemo wiki!
 ### Sprint 2:
 * [Meeting Minutes 3](https://github.com/jameelbrochu/AnyMemo/wiki/Meeting-Minutes-3)
 * [Meeting Minutes 4](https://github.com/jameelbrochu/AnyMemo/wiki/Meeting-Minutes-4)
+### Release 1:
+* [Release-Meeting-1](https://github.com/jameelbrochu/AnyMemo/wiki/Release-Meeting-1)
+### Sprint 3:
+* [Meeting Minutes 5](https://github.com/jameelbrochu/AnyMemo/wiki/Meeting-Minutes-5)
+* [Meeting Minutes 6](https://github.com/jameelbrochu/AnyMemo/wiki/Meeting-Minutes-6)
 ## Diagrams
 * [Component Diagram](https://github.com/jameelbrochu/AnyMemo/wiki/Component-Diagram)
 * [Layered Diagram](https://github.com/jameelbrochu/AnyMemo/wiki/Layered-Diagram)
