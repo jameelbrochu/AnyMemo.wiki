@@ -1,6 +1,7 @@
 Welcome to the AnyMemo wiki!
 
 ## Pull Request Policy
+* [Pull Request Policy](https://github.com/jameelbrochu/AnyMemo/wiki/Pull-Request-Policy)
 
 ## Coding Conventions 
 ### AOSP Java Coding Style:
