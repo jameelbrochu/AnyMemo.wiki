@@ -3,6 +3,7 @@ Before merging a pull request:
 2. At least two reviewers must have thoroughly reviewed the code, commented and approved.
 3. If bugs are identified, create a bug.
 4. Run the continuous integration and make sure the build passes.
+5. Add a link to the CI report or attach the pdf of the report.
 
 After merging the pull request:
 1. After merging the pull request, close all completed issues associated with the pull request.
