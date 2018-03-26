@@ -4,6 +4,7 @@ Before merging a pull request:
 3. If bugs are identified, create a bug.
 4. Run the continuous integration and make sure the build passes.
 5. Add a link to the CI report or attach the pdf of the report.
+6. Run espresso tests locally and add screenshots of passing tests to the pull request.
 
 After merging the pull request:
 1. After merging the pull request, close all completed issues associated with the pull request.
