@@ -22,7 +22,7 @@ Welcome to the AnyMemo wiki!
 * [Meeting Minutes 6](https://github.com/jameelbrochu/AnyMemo/wiki/Meeting-Minutes-6)
 * [Meeting Minutes 7](https://github.com/jameelbrochu/AnyMemo/wiki/Meeting-Minutes-7)
 ### Sprint 4:
-* [Meeting Minutes 8]
+* [Meeting Minutes 8](https://github.com/jameelbrochu/AnyMemo/wiki/Meeting-Minutes-8)
 ## Diagrams
 * [Component Diagram](https://github.com/jameelbrochu/AnyMemo/wiki/Component-Diagram)
 * [Layered Diagram](https://github.com/jameelbrochu/AnyMemo/wiki/Layered-Diagram)
