@@ -9,3 +9,10 @@ Before merging a pull request:
 After merging the pull request:
 1. After merging the pull request, close all completed issues associated with the pull request.
 2. Update the class diagram.
+
+List of espresso tests to run:
+* org/liberty/android/fantastischmemo/test/ui/FavouriteTest.java
+* org/liberty/android/fantastischmemo/test/ui/shuffleTest.java
+* org/liberty/android/fantastischmemo/test/ui/HintToggleCheckboxTest.java
+* org/liberty/android/fantastischmemo/test/ui/HintTest.java
+* org/liberty/android/fantastischmemo/test/ui/TimerTest.java
