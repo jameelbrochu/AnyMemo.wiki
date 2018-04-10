@@ -1,6 +1,6 @@
 Meeting 11: April 9th, 2018
 
-Sprint 5 release:
+Sprint 5 live demo/discussion:
 * Put a test for limit of character count for multiple choice (Set a max)
 * Think of edge cases and different scenarios
 * What does highlight mean for favourite overview? Maybe change it to a star.
