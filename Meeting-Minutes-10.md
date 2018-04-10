@@ -1,9 +1,11 @@
 Meeting 11: April 9th, 2018
 
-Sprint 5 release / Sprint 6 planning:
+Sprint 5 release:
 * Put a test for limit of character count for multiple choice (Set a max)
 * Think of edge cases and different scenarios
 * What does highlight mean for favourite overview? Maybe change it to a star.
+
+Sprint 6 planning:
 * Every time you test, include the acceptance tests.
 * For static analysis, the plain basic report is fine.
 * Maybe try more analytics for history of quizzes
