@@ -19,6 +19,10 @@
 * org/liberty/android/fantastischmemo/test/ui/HintTest.java
 * org/liberty/android/fantastischmemo/test/ui/TimerTest.java
 * org/libertyandroid/fantastischmemo/test/ui/QuizHistoryTest.java
+* org/libertyandroid/fantastischmemo/test/ui/MC_Edit.java
+* org/libertyandroid/fantastischmemo/test/ui/MC_Study.java
+* org/libertyandroid/fantastischmemo/test/ui/MC_AnswerNotSelected.java
+
 
 **Features to test manually:**
 
