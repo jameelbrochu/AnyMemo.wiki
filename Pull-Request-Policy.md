@@ -42,3 +42,9 @@ B. Timer text colour and sound - ([User story #88](https://github.com/jameelbroc
   5. If I am still not done the quiz, in the last 10 seconds, the countdown timer is displayed in Red.
   6. If I am still not done the quiz, in the last 5 seconds, an alarm sound is played. 
 
+C. Create detailed results page to review quiz - ([User story #87](https://github.com/jameelbrochu/AnyMemo/issues/87))
+  1. Start the quiz 
+  2. Verify that the quiz can be played 
+  3. At the end of the quiz, verify that there is a "Review" button 
+  4. When the "Review" button is clicked, verify that the correct questions are displayed in green and the incorrect questions are displayed in red.
+  5. Verify that the score is displayed bottom center. 
