@@ -1,20 +1,20 @@
 ## Class Diagram 
 
 **Fragment:**
-![image](https://user-images.githubusercontent.com/25259429/38206473-872079b4-3678-11e8-86ed-bc3d32d8180a.png)
+![image](https://user-images.githubusercontent.com/25259429/38707226-82e5fe60-3e7e-11e8-9993-0ca77c860f1b.png)
 
 **Activity:**
-![image](https://user-images.githubusercontent.com/25259429/38206520-b029e304-3678-11e8-96d0-ed1f8f7f9047.png)
+![image](https://user-images.githubusercontent.com/25259429/38707322-f6da7472-3e7e-11e8-970f-fc338c408d71.png)
 
 **DAO:**
-![image](https://user-images.githubusercontent.com/25259429/38206554-d652d5e0-3678-11e8-921f-10a5db6c56cb.png)
+![image](https://user-images.githubusercontent.com/25259429/38707304-de7ed67a-3e7e-11e8-8648-19f0f784fa1b.png)
 
 **Provider:**
 ![overall - provider](https://user-images.githubusercontent.com/15826622/37571582-d82eb686-2ad4-11e8-8b00-b75e481f07cf.png)
 
 **Services:**
-![service](https://user-images.githubusercontent.com/25259429/35531924-7c0c0faa-0506-11e8-95e5-67525cdfeb23.jpeg)
+![image](https://user-images.githubusercontent.com/25259429/38707251-a44a78d8-3e7e-11e8-8987-e86ead220a14.png)
 
 **Entity:**
-![image](https://user-images.githubusercontent.com/25259429/38206581-edba931c-3678-11e8-9977-c05776f9db69.png)
+![image](https://user-images.githubusercontent.com/25259429/38707269-b9eba298-3e7e-11e8-9440-5f8befac3c06.png)
 
