@@ -26,6 +26,7 @@ Welcome to the AnyMemo wiki!
 ### Release 2:
 * [Release-Meeting-2](https://github.com/jameelbrochu/AnyMemo/wiki/Release-Meeting-2)
 ### Sprint 5:
+* [Meeting Minutes 9](https://github.com/jameelbrochu/AnyMemo/wiki/Meeting-Minutes-9)
 ### Sprint 6:
 * [Meeting Minutes 10](https://github.com/jameelbrochu/AnyMemo/wiki/Meeting-Minutes-10)
 ## Diagrams
