@@ -18,6 +18,7 @@
 * org/liberty/android/fantastischmemo/test/ui/HintToggleCheckboxTest.java
 * org/liberty/android/fantastischmemo/test/ui/HintTest.java
 * org/liberty/android/fantastischmemo/test/ui/TimerTest.java
+* org/libertyandroid/fantastischmemo/test/ui/QuizHistoryTest.java
 
 **Features to test manually:**
 
