@@ -30,6 +30,7 @@ Welcome to the AnyMemo wiki!
 ### Sprint 6:
 * [Meeting Minutes 10](https://github.com/jameelbrochu/AnyMemo/wiki/Meeting-Minutes-10)
 * [Meeting Minutes 11](https://github.com/jameelbrochu/AnyMemo/wiki/Meeting-Minutes-11)
+* [Meeting Minutes 12](https://github.com/jameelbrochu/AnyMemo/wiki/Meeting-Minutes-12)
 ## Diagrams
 * [Component Diagram](https://github.com/jameelbrochu/AnyMemo/wiki/Component-Diagram)
 * [Layered Diagram](https://github.com/jameelbrochu/AnyMemo/wiki/Layered-Diagram)
